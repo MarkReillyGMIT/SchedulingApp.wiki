@@ -6,3 +6,5 @@ SchedulingApp is an application that allows the user to make a schedule.It allow
 
 [Run The Application](https://github.com/MarkReillyGMIT/SchedulingApp/wiki/Running-The-Application)
 
+[Navigation](https://github.com/MarkReillyGMIT/SchedulingApp/wiki/Navigation)
+
