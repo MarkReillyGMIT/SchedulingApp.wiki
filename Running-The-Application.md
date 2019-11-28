@@ -1,5 +1,8 @@
 In the project directory:
 
+## Run npm install
+Install dependencies.
+
 ## Run npm start
 Runs the application in the development mode.
 
