@@ -1,6 +1,7 @@
 In the project directory:
 
 ## Run npm install
+Also run npm install in the backend directory
 Install dependencies.
 
 ## Run npm start
